@@ -1,0 +1,47 @@
+[
+  {
+    "id": 101,
+    "title": "Junior React Developer",
+    "company": "TechFlow Srinagar",
+    "location": "Remote / Srinagar",
+    "skills_required": ["React", "Tailwind CSS", "Git", "REST APIs"],
+    "salary": "₹4.5 - 6 LPA",
+    "posted_date": "2027-02-12"
+  },
+  {
+    "id": 102,
+    "title": "Python Backend Intern",
+    "company": "DataMinds AI",
+    "location": "Bangalore",
+    "skills_required": ["Python", "Flask", "PostgreSQL", "Docker"],
+    "salary": "₹15,000 / month",
+    "posted_date": "2027-02-10"
+  },
+  {
+    "id": 103,
+    "title": "Full Stack Engineer (Fresher)",
+    "company": "InnovateHub",
+    "location": "Delhi NCR",
+    "skills_required": ["MERN Stack", "MongoDB", "Express", "React", "Node.js"],
+    "salary": "₹5 - 8 LPA",
+    "posted_date": "2027-02-08"
+  },
+  {
+    "id": 104,
+    "title": "AI/ML Trainee",
+    "company": "FutureScale",
+    "location": "Hyderabad",
+    "skills_required": ["Python", "TensorFlow", "spaCy", "Scikit-learn"],
+    "salary": "₹6 LPA",
+    "posted_date": "2027-02-14"
+  },
+  {
+    "id": 105,
+    "title": "DevOps Associate",
+    "company": "CloudSystems",
+    "location": "Pune",
+    "skills_required": ["AWS", "Linux", "Jenkins", "Kubernetes"],
+    "salary": "₹4.5 LPA",
+    "posted_date": "2027-02-11"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C++", "C#", "Go", "Rust", "PHP", "Swift", "Kotlin"
+  ],
+  "frontend": [
+    "React", "Angular", "Vue.js", "Next.js", "Tailwind CSS", "Redux", "HTML5", "CSS3", "Bootstrap", "Material UI"
+  ],
+  "backend": [
+    "Node.js", "Express", "Django", "Flask", "FastAPI", "Spring Boot", "ASP.NET", "Ruby on Rails", "GraphQL"
+  ],
+  "database": [
+    "PostgreSQL", "MongoDB", "MySQL", "Redis", "Oracle", "SQL Server", "Firebase", "Cassandra", "Vector DB"
+  ],
+  "devops": [
+    "Docker", "Kubernetes", "AWS", "Azure", "Google Cloud", "Jenkins", "Git", "GitHub Actions", "Terraform", "Linux"
+  ],
+  "ai_ml": [
+    "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "NLP", "spaCy", "OpenAI API", "GenAI", "LLMs", "RAG"
+  ]
+}

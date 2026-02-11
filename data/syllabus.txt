@@ -1,0 +1,39 @@
+CLUSTER UNIVERSITY SRINAGAR
+SYLLABUS FOR BACHELOR OF COMPUTER APPLICATIONS (BCA)
+SESSION: 2024-2028
+
+SEMESTER 1:
+- CS101: Programming in C
+  Topics: Variables, Data Types, Loops, Functions, Pointers, Structures.
+- CS102: Fundamentals of IT
+  Topics: Block Diagram of Computer, Input/Output Devices, Operating System Basics.
+
+SEMESTER 2:
+- CS201: Data Structures using C
+  Topics: Arrays, Linked Lists, Stacks, Queues, Trees, Graphs.
+- CS202: Database Management Systems (DBMS)
+  Topics: ER Diagrams, Normalization (1NF, 2NF, 3NF), SQL Basics, Relational Algebra.
+
+SEMESTER 3:
+- CS301: Object Oriented Programming with C++
+  Topics: Classes, Objects, Inheritance, Polymorphism, Exception Handling.
+- CS302: Operating Systems
+  Topics: Process Management, CPU Scheduling, Deadlocks, Memory Management.
+
+SEMESTER 4:
+- CS401: Core Java Programming
+  Topics: JVM Architecture, Bytecode, Multithreading, JDBC Connectivity, Applets.
+- CS402: Software Engineering
+  Topics: SDLC Models (Waterfall, Spiral), Testing (Black box, White box), SRS.
+
+SEMESTER 5:
+- CS501: Web Technologies
+  Topics: HTML, CSS, JavaScript (Basic Validation), PHP (Introduction), MySQL Connectivity.
+- CS502: Computer Networks
+  Topics: OSI Model, TCP/IP, IP Addressing, Switching, Routing Protocols.
+
+SEMESTER 6:
+- CS601: Project Work (Minor)
+  Topics: Development of Desktop/Web Applications using taught technologies.
+
+Note: Curriculum focused on foundational concepts. Advanced frameworks are elective.

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gap Scanner Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: white; padding: 40px; }
+        .card { background: #1e293b; border-radius: 12px; padding: 20px; margin-bottom: 20px; border-left: 5px solid #38bdf8; }
+        h1 { color: #38bdf8; }
+        .tag { background: #0ea5e9; padding: 4px 10px; border-radius: 20px; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <h1>🚀 Campus-to-Career Gap Scanner</h1>
+    <p>Welcome, <strong>Omar</strong>. Here are your live job openings:</p>
+    <div id="jobs">Loading live data...</div>
+
+    <script>
+        fetch('/api/jobs').then(res => res.json()).then(data => {
+            const container = document.getElementById('jobs');
+            container.innerHTML = data.map(job => `
+                <div class="card">
+                    <h3>${job.title} at ${job.company}</h3>
+                    <p>${job.location}</p>
+                    <div>${job.required_skills.map(s => `<span class="tag">${s}</span>`).join(' ')}</div>
+                </div>
+            `).join('');
+        });
+    </script>
+</body>
+</html>

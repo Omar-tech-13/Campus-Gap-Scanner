@@ -1,0 +1,30 @@
+{
+  "student_name": "Omar Rashid Lone",
+  "university": "Cluster University Srinagar",
+  "syllabus_score": 65,
+  "gap_analysis": {
+    "found_in_syllabus": [
+      "Java", "C++", "SQL", "HTML", "CSS", "JavaScript", "PHP", "MySQL", "Data Structures"
+    ],
+    "missing_market_skills": [
+      { "skill": "React", "category": "Frontend", "demand_level": "High" },
+      { "skill": "Node.js", "category": "Backend", "demand_level": "High" },
+      { "skill": "Docker", "category": "DevOps", "demand_level": "Critical" },
+      { "skill": "AWS", "category": "Cloud", "demand_level": "High" },
+      { "skill": "Python", "category": "Language", "demand_level": "Medium" },
+      { "skill": "Git", "category": "Tools", "demand_level": "Critical" }
+    ]
+  },
+  "recommendations": [
+    {
+      "course": "Full Stack Open (React + Node)",
+      "url": "https://fullstackopen.com/",
+      "duration": "4 Weeks"
+    },
+    {
+      "course": "Docker for Beginners",
+      "url": "https://docker-curriculum.com/",
+      "duration": "1 Week"
+    }
+  ]
+}
